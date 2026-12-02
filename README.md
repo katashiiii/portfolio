@@ -13,5 +13,3 @@ npm run preview  # preview the production build
 
 Requires Node.js 18+.
 
-
-```
